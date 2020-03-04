@@ -12,7 +12,7 @@ Request(클라이언트 -> 서버)로 전달할 때는 @DateTimeFormat 을 사�
     private LocalDate birthDay;
 
     @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd'T'HH:mm:ss", timezone = "Asia/Seoul")
-    private LocalDateTime registDate;
+    private LocalDateTime registDate;  // --> 날짜와 시간사이에 있는 T는 공백대신이다.
 
     public HelloDTO3(Long customerId, String customerName, String cellPhone, LocalDate birthDay, LocalDateTime registDate) {
         this.customerId = customerId;
