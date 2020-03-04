@@ -58,6 +58,7 @@ public class HelloController {
 ```
 ### 테스트 결과
 ```
-{"customerId":10,"customerName":"장만월","registDateTime":"2019-12-14T06:34:20"}
+get으로 전달 : /hello4?customerId=10&customerName=장만월&registDateTime=2019-12-14T06:34:20"
+결과 : {"customerId":10,"customerName":"장만월","registDateTime":"2019-12-14T06:34:20"}
 ```
 > 정리 한 원글: https://m.blog.naver.com/PostView.nhn?blogId=varkiry05&logNo=221736856257&proxyReferer=https%3A%2F%2Fwww.google.com%2F
